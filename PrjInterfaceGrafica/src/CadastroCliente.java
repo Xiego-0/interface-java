@@ -23,8 +23,6 @@ public class CadastroCliente extends JFrame {
         setSize(400, 300);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setLocationRelativeTo(null);
-
-        // Sem Layout
         setLayout(null);
 
         // Labels
